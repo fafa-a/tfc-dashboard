@@ -1,4 +1,5 @@
 import { createClient } from '@supabase/supabase-js'
+console.log('supabase.server.ts')
 
 /**
  * Get Supabase environment variables
